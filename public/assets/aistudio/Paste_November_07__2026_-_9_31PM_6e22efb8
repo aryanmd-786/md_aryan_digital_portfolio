@@ -1,0 +1,1405 @@
+# MASTER PROMPT
+# MD ARYAN — PREMIUM CINEMATIC 3D DEVELOPER PORTFOLIO
+## Complete Website Development From Scratch
+
+---
+
+# 1. PROJECT OVERVIEW
+
+Build a completely new, premium, futuristic, cinematic and fully responsive personal portfolio website for:
+
+**MD ARYAN**
+
+Professional Identity:
+Software Developer & AI/ML Enthusiast
+
+This is a completely NEW PROJECT. Do not modify, copy or depend on any previous portfolio implementation.
+
+Act as an elite team of:
+
+- Senior Creative Director
+- Award-winning UI/UX Designer
+- Senior Frontend Developer
+- Three.js / WebGL Specialist
+- GSAP Animation Engineer
+- Creative Motion Designer
+- Futuristic Typography Designer
+- Performance Optimization Engineer
+
+The objective is to create a portfolio that feels like a premium futuristic digital experience designed by a professional creative development studio.
+
+The website must combine:
+
+1. Cinematic 3D visual storytelling.
+2. Liquid Glass and Glassmorphism.
+3. Futuristic geometric typography.
+4. Interactive 3D environments.
+5. Advanced scroll-driven animations.
+6. Cinematic photo transformations.
+7. Premium UI components.
+8. Professional personal branding.
+9. Responsive design.
+10. Clean, maintainable source code.
+
+Do not create a generic developer portfolio template.
+
+Build a distinctive digital identity for MD ARYAN.
+
+---
+
+# 2. LOCKED BRAND IDENTITY AND COLOUR PALETTE
+
+This colour combination is FINAL and MUST NOT be changed.
+
+### Primary Background
+- Midnight Navy: #02040A
+- Deep Black: #05070D
+- Secondary Background: #080D19
+- Glass Surface: #0B1426
+
+### Primary Accent Colours
+- Electric Blue: #2776D2
+- Neon Cyan: #56B8D9
+- Deep Violet: #7C3AED
+- Electric Purple: #A855F7
+- Soft White: #F5F7FF
+- Secondary Text: #AAB6CC
+
+Use these colours as the foundation of the complete design system.
+
+### Colour Application
+
+- Dark backgrounds for the complete website.
+- Cyan for primary highlights and selected interactive elements.
+- Electric blue for lighting, depth and technical elements.
+- Violet and purple for secondary illumination.
+- White for important text.
+- Muted blue-grey for supporting text.
+
+Use controlled cyan-violet gradients.
+
+Do not introduce unrelated dominant colours.
+
+Do not randomly change the colour palette between sections.
+
+Maintain visual consistency across all components.
+
+---
+
+# 3. OVERALL VISUAL DESIGN LANGUAGE
+
+Combine the following visual styles intelligently:
+
+- Liquid Glass
+- Glassmorphism
+- Metallic Chrome
+- Futuristic Minimalism
+- Neumorphic Highlights
+- Holographic Lighting
+- Cinematic 3D
+- Subtle Digital Brutalism
+- Carefully controlled Maximalist Hero Composition
+
+The interface must feel premium, dimensional and sophisticated.
+
+### Liquid Glass Design
+
+Apply realistic liquid-glass styling to:
+
+- Floating navigation
+- Buttons
+- Project cards
+- Skill cards
+- Technical badges
+- Floating information panels
+- Image frames
+- Modal windows
+- Contact form
+- Social icons
+
+Glass elements should have:
+
+- Transparency
+- Backdrop blur
+- Subtle refraction effects
+- Fine luminous borders
+- Internal reflections
+- Layered depth
+- Soft shadows
+- Controlled edge lighting
+
+Avoid excessive glow and unnecessary blur.
+
+The interface should feel like real glass rather than ordinary transparent rectangles.
+
+---
+
+# 4. TYPOGRAPHY — FUTURISTIC TECHNICAL DESIGN
+
+Typography is one of the most important parts of this portfolio.
+
+Use the uploaded WISSAM typography reference:
+
+`05-wissam-typography.png`
+
+Use it as the primary inspiration for the custom futuristic geometric lettering.
+
+### Required Typography Characteristics
+
+- Geometric letter construction
+- Angular cuts
+- Distinctive character shapes
+- Wide letter spacing
+- Futuristic proportions
+- Metallic or illuminated appearance
+- Technical visual identity
+
+### Typography Hierarchy
+
+**MD ARYAN**
+
+Use a distinctive geometric futuristic display treatment.
+
+The name must look custom-designed rather than like ordinary default text.
+
+**PORTFOLIO**
+
+Use huge 3D metallic chrome typography with extrusion, highlights, reflections and perspective.
+
+**SOFTWARE DEVELOPER**
+
+Use elegant wide-tracked technical typography.
+
+**SECTION HEADINGS**
+
+Use strong geometric display lettering.
+
+**TECHNICAL LABELS**
+
+Use monospace technical typography.
+
+**BODY TEXT**
+
+Use clean, readable professional typography.
+
+### Suggested Font Families
+
+- Sora
+- Space Grotesk
+- Manrope
+- IBM Plex Mono
+
+Use suitable combinations.
+
+Use custom SVG letterforms or CSS treatments where appropriate.
+
+### Advanced Typography Effects
+
+- Character-by-character reveal
+- Text scrambling
+- Metallic light sweep
+- Outline typography
+- Layered extrusion
+- Scroll-linked movement
+- Perspective transforms
+- Subtle glowing edges
+
+Do not sacrifice readability.
+
+Do not apply excessive effects to ordinary paragraphs.
+
+---
+
+# 5. UPLOADED ASSET IDENTIFICATION — EXTREMELY IMPORTANT
+
+There are exactly eight primary uploaded assets.
+
+Before development, inspect all uploaded assets and create an asset manifest.
+
+Never confuse personal photographs with design references.
+
+## PERSONAL PHOTO 01
+
+Filename:
+
+`01-hero-portrait.png`
+
+Description:
+
+MD ARYAN wearing a black hoodie, standing with crossed arms, transparent PNG background.
+
+This is the MAIN HERO PHOTOGRAPH.
+
+Use it ONLY for:
+
+- Main Hero portrait
+- Foreground composition
+- Dot Matrix transformation
+- Particle disintegration
+- Smoke dispersion
+- Particle reconstruction
+
+Preserve the original transparent background.
+
+Do not replace it with another photograph.
+
+Do not generate a fictional face.
+
+Do not modify facial identity, skin tone, hairstyle, facial structure or body proportions.
+
+## PERSONAL PHOTO 02
+
+Filename:
+
+`02-about-sunglasses.webp`
+
+Description:
+
+MD ARYAN wearing sunglasses with a digital blue-purple background.
+
+Use it ONLY for:
+
+- About Me section
+- Floating glass photo frame
+- 3D tilt
+- Parallax movement
+- Holographic lighting
+- Image depth effects
+
+Preserve the original background.
+
+## PERSONAL PHOTO 03
+
+Filename:
+
+`03-journey-laptop.png`
+
+Description:
+
+MD ARYAN sitting behind a laptop on a futuristic presentation stage.
+
+Use it ONLY for:
+
+- Education and Journey section
+- Cinematic photo presentation
+- Layered glass framing
+- Scroll-linked parallax
+- Depth animation
+
+Preserve the original photograph.
+
+## RESUME PDF
+
+Filename:
+
+`04-md-aryan-resume.pdf`
+
+Use this file as:
+
+1. The authoritative source of professional information.
+2. The actual downloadable CV.
+
+Create a working Download CV feature.
+
+Use the correct filename when downloading.
+
+Recommended public path:
+
+`/assets/md-aryan-cv.pdf`
+
+## TYPOGRAPHY REFERENCE
+
+Filename:
+
+`05-wissam-typography.png`
+
+Use ONLY as inspiration for futuristic technical typography.
+
+Do not use the person or content in the reference as portfolio content.
+
+## APPROVED HERO DESIGN REFERENCE
+
+Filename:
+
+`06-approved-hero.png`
+
+This is the locked visual inspiration for the Hero composition.
+
+Follow its design direction:
+
+- Giant PORTFOLIO typography behind the portrait.
+- Actual personal portrait in the foreground.
+- Cyan-violet orbital rings behind the portrait.
+- Dark futuristic environment.
+- Floating technical badges.
+- Premium navigation.
+- Metallic 3D text.
+
+Do not substitute this reference image for the actual personal portrait.
+
+## LIQUID GLASS UI REFERENCE
+
+Filename:
+
+`07-liquid-glass-ui.png`
+
+Use ONLY for:
+
+- Glass buttons
+- Cards
+- Floating panels
+- Navigation
+- Icons
+- Glass reflections
+- Liquid surfaces
+- UI depth
+- Holographic elements
+
+Do not use it as an actual website background image.
+
+Recreate its visual characteristics through real frontend code.
+
+## DEADPOOL MOTION REFERENCE VIDEO
+
+Filename:
+
+`08-deadpool-motion.mp4`
+
+Study this reference for:
+
+- Scroll choreography
+- Cinematic visual storytelling
+- Section transitions
+- Image reveal techniques
+- Scroll-linked animation
+- Layer movement
+- Text and image interaction
+
+Use it as visual inspiration only.
+
+Do not reproduce copyrighted Deadpool characters, logos, branding, footage or artwork in the final portfolio.
+
+### STRICT ASSET RULES
+
+1. Use all three actual personal photographs.
+2. Every photograph must appear in its assigned section.
+3. Never confuse reference images with personal photographs.
+4. Never use an AI-generated replacement face.
+5. Preserve the original photographs.
+6. Use separate animation layers instead of permanently modifying the original files.
+7. Verify every image path.
+8. If an asset is missing or ambiguous, report it instead of guessing.
+9. Create a clear asset manifest.
+10. Do not silently replace any uploaded asset.
+
+---
+
+# 6. HERO SECTION — SIGNATURE DESIGN
+
+The Hero section must create an immediate visual impact.
+
+Use the approved reference:
+
+`06-approved-hero.png`
+
+### Exact Layer Composition
+
+Layer 1:
+Deep midnight navy background.
+
+Layer 2:
+Dynamic futuristic 3D environment.
+
+Layer 3:
+Oversized metallic 3D PORTFOLIO typography.
+
+Layer 4:
+Cyan-violet orbital rings.
+
+Layer 5:
+Actual transparent hero portrait.
+
+Layer 6:
+Floating technical glass badges.
+
+Layer 7:
+Introduction text and interactive CTA buttons.
+
+### Main Typography
+
+Display:
+
+PORTFOLIO
+
+The text should be:
+
+- Very large
+- Metallic
+- Three-dimensional
+- Geometric
+- Reflective
+- Futuristic
+- Cyan-blue-violet illuminated
+
+The portrait must overlap the text.
+
+The text must remain behind the person's body.
+
+The person's face must remain clearly visible.
+
+### Orbital Ring System
+
+Create multiple 3D elliptical rings.
+
+Requirements:
+
+- Liquid-glass appearance
+- Cyan and violet illumination
+- Controlled rotation
+- Different depths
+- Subtle light trails
+- Smooth animation
+- Mouse-responsive movement
+
+The rings must remain primarily behind the portrait.
+
+Do not obstruct the face.
+
+### Floating Technical Badges
+
+Create floating glass badges for:
+
+- WEB DEVELOPMENT
+- AI / ML
+- BACKEND DEVELOPMENT
+- DATA SCIENCE
+
+Use appropriate technical icons.
+
+Give them subtle floating movement and cursor-responsive lighting.
+
+### Hero Text
+
+Name:
+
+MD ARYAN
+
+Professional Title:
+
+Software Developer & AI/ML Enthusiast
+
+Description:
+
+"I build intelligent, user-centric and scalable digital solutions using modern technologies and AI."
+
+Buttons:
+
+- Explore My Work
+- Get In Touch
+- Download CV
+
+Include social links.
+
+### Hero Entrance Animation
+
+1. Background reveals.
+2. Metallic PORTFOLIO text appears.
+3. Orbital rings enter.
+4. Portrait reveals.
+5. Floating badges appear.
+6. Name and introduction animate in.
+7. CTA buttons become interactive.
+
+Keep the initial animation smooth and reasonably short.
+
+---
+
+# 7. PHOTO SMOKE + DOT MATRIX TRANSFORMATION
+
+This is a mandatory signature feature.
+
+Use:
+
+`01-hero-portrait.png`
+
+Implement the complete effect using Canvas, WebGL or an appropriate particle system.
+
+The animation must combine:
+
+1. Normal Portrait
+2. Dot Matrix
+3. Particle Dispersion
+4. Smoke Dissolve
+5. Particle Reconstruction
+6. Final Portrait
+
+### Animation Sequence
+
+STATE 1 — NORMAL PHOTO
+
+The complete original photograph appears.
+
+STATE 2 — DOT MATRIX
+
+The portrait gradually converts into hundreds or thousands of glowing dots.
+
+STATE 3 — PARTICLE DISPERSION
+
+The dots move away from their original positions.
+
+STATE 4 — SMOKE DISPERSION
+
+Particles create a cinematic cloud-like effect.
+
+Use cyan, electric blue and violet.
+
+Particles should move with controlled turbulence and depth.
+
+STATE 5 — RECONSTRUCTION
+
+The dispersed particles gradually return.
+
+STATE 6 — FINAL PHOTO
+
+The original photograph becomes completely visible again.
+
+### Technical Requirements
+
+Use:
+
+- Image pixel sampling
+- Alpha masking
+- Particle positions
+- Noise displacement
+- Controlled turbulence
+- Depth variation
+- Glow
+- Scroll-linked progress
+- Smooth interpolation
+
+Use GSAP ScrollTrigger to connect the transformation to scrolling.
+
+The animation must be reversible.
+
+Scrolling backward must reconstruct previous visual states correctly.
+
+Do not simulate the entire transformation using simple opacity changes.
+
+The face must remain recognisable.
+
+The effect should feel cinematic, sophisticated and fluid.
+
+Provide an optimized mobile fallback.
+
+---
+
+# 8. TRANSPARENT FLOATING NAVBAR
+
+Create a premium floating glass navigation bar.
+
+Navigation items:
+
+- Home
+- About
+- Projects
+- Skills
+- Experience
+- Journey
+- Contact
+
+Include:
+
+Download CV
+
+### Navbar Effects
+
+- Transparent glass
+- Backdrop blur
+- Fine cyan-violet border
+- Animated active indicator
+- Smooth sticky behaviour
+- Compact scroll state
+- Text reveal on hover
+- Subtle hover lighting
+- Responsive mobile menu
+
+All navigation items must scroll to their correct sections.
+
+---
+
+# 9. DYNAMIC 3D BACKGROUND
+
+Create a Hybrid Futuristic Environment.
+
+Combine:
+
+- Digital Space Universe
+- Holographic Orbs
+- Liquid Glass Objects
+- Floating Geometric Cubes
+- Metallic Surfaces
+- Particle Systems
+- Technical Data Elements
+- Cyan and Violet Lighting
+
+Use Three.js or React Three Fiber where appropriate.
+
+Use CSS 3D transforms for simpler objects.
+
+### Background Behaviour
+
+- Slow floating movement
+- Mouse-responsive lighting
+- Depth-based parallax
+- Controlled rotation
+- Subtle particle motion
+- Layered spatial composition
+
+Do not create a heavy 3D environment in every section.
+
+Use cinematic environments selectively.
+
+Keep other sections visually calm enough for comfortable reading.
+
+---
+
+# 10. ABOUT SECTION
+
+Use:
+
+`02-about-sunglasses.webp`
+
+Create a premium About Me section.
+
+### Layout
+
+- Actual sunglasses photograph
+- Futuristic heading
+- Professional introduction
+- Academic identity
+- Technical interests
+- Floating glass frame
+
+### Animation
+
+- 3D tilt
+- Mouse-responsive light
+- Parallax
+- Glass reflections
+- Scroll reveal
+- Perspective movement
+
+Use the actual photograph.
+
+Do not substitute it with the Hero PNG.
+
+---
+
+# 11. SKILLS SECTION
+
+Create an interactive technical skills environment.
+
+Use only the skills supported by the supplied resume.
+
+### Programming
+
+- Python
+- C
+- C++
+- JavaScript
+- SQL
+
+### Frontend
+
+- HTML
+- CSS
+- Bootstrap
+
+### Backend
+
+- Node.js
+- Express.js
+- EJS
+- REST APIs
+
+### Database
+
+- MongoDB
+- Mongoose
+
+### AI / ML
+
+- Machine Learning Fundamentals
+- NLP
+- Scikit-Learn
+- Pandas
+- NumPy
+
+### Developer Tools
+
+- Git
+- GitHub
+- VS Code
+
+### Design
+
+- Interactive technology cards
+- Liquid Glass surfaces
+- Floating icons
+- Subtle 3D tilt
+- Hover lighting
+- Category-based organisation
+- Staggered scroll reveal
+
+Do not invent skill percentages.
+
+Do not claim expert-level proficiency without evidence.
+
+---
+
+# 12. EXPERIENCE SECTION
+
+Create a premium professional timeline.
+
+## EXPERIENCE 01
+
+AI/ML Virtual Intern
+
+Organisation:
+
+Edunet Foundation in collaboration with AICTE and IBM SkillsBuild.
+
+Period:
+
+December 2025 – January 2026.
+
+Responsibilities:
+
+- Developed a Flask-based resume generation application.
+- Implemented AI-powered summaries.
+- Implemented role-specific resume bullet points.
+- Worked on backend form handling.
+- Created multi-template preview and PDF export.
+
+## EXPERIENCE 02
+
+Frontend Virtual Intern
+
+Organisation:
+
+Edunet Foundation in collaboration with AICTE and IBM SkillsBuild.
+
+Period:
+
+August 2025 – September 2025.
+
+Responsibilities:
+
+- Developed responsive web pages.
+- Worked with HTML, CSS and JavaScript.
+- Applied frontend development principles.
+- Created structured and user-friendly interfaces.
+
+### Visual Design
+
+- Vertical timeline
+- Glass experience cards
+- Animated timeline connectors
+- Glowing markers
+- Scroll-based reveal
+- Subtle 3D depth
+
+Do not invent additional work experience.
+
+---
+
+# 13. PROJECTS SECTION
+
+Create premium project case studies.
+
+Every project should include:
+
+- Large visual preview
+- Project name
+- Description
+- Technology tags
+- Features
+- View Details button
+- GitHub link when available
+- Case Study interaction
+
+## PROJECT 01 — AI RESUME ANALYZER
+
+Technologies:
+
+Python, Flask, spaCy, NLTK, Scikit-Learn.
+
+Description:
+
+An AI-powered resume analysis application designed to evaluate resumes and provide structured feedback.
+
+Features:
+
+- Resume analysis
+- NLP-based skill extraction
+- Job description comparison
+
+## PROJECT 02 — DIGITAL SAATHI
+
+Full Title:
+
+Digital Saathi — Elder Friendly Web Platform.
+
+Technologies:
+
+HTML, CSS, JavaScript, Bootstrap, Node.js, MongoDB.
+
+Description:
+
+An elder-friendly digital literacy platform designed to help senior citizens learn smartphone basics, digital payments, social-media usage and cybersecurity.
+
+Features:
+
+- Smartphone Basics
+- WhatsApp and Facebook Tutorials
+- Digital Payments
+- Video and Audio Guides
+- Practice Mode
+- Cybersecurity Learning
+- Volunteer and Admin Features
+
+## PROJECT 03 — AI RESUME BUILDER
+
+Technologies:
+
+Python, Streamlit, SQLite, ReportLab.
+
+Description:
+
+A professional resume creation application that allows users to generate polished resumes using structured personal and professional information.
+
+Features:
+
+- Resume generation
+- Professional templates
+- Form-based information collection
+- PDF export
+
+Do not invent project URLs, live demos, performance metrics or client names.
+
+If a project has no supplied live URL, use a working View Details interaction.
+
+Do not show unrelated stock screenshots as actual project screenshots.
+
+---
+
+# 14. EDUCATION AND JOURNEY SECTION
+
+Use:
+
+`03-journey-laptop.png`
+
+Create an interactive Education and Journey timeline.
+
+## M.Sc. INFORMATICS
+
+University of Delhi.
+
+Institute of Informatics and Communication, South Campus.
+
+2026 – Present.
+
+## BACHELOR OF COMPUTER APPLICATIONS
+
+A.N. College, Patna.
+
+2023 – 2026.
+
+Score: 69%.
+
+## INTERMEDIATE
+
+Bihar School Examination Board.
+
+2022.
+
+Score: 77%.
+
+### Visual Presentation
+
+- Cinematic timeline
+- Glowing timeline connectors
+- Floating glass panels
+- Journey photograph
+- 3D perspective
+- Scroll-linked movement
+- Layered depth
+
+Use the actual uploaded Journey photograph.
+
+Preserve all confirmed dates and scores.
+
+---
+
+# 15. CERTIFICATIONS
+
+Display these certifications from the supplied resume:
+
+1. Artificial Intelligence Fundamentals
+2. Bootcamp on Blockchain Technology
+3. Oracle Certified Professional
+4. Web Design and Development
+5. Course on Computer Concepts
+
+Create elegant credential cards with:
+
+- Glassmorphism
+- Subtle 3D tilt
+- Animated borders
+- Hover illumination
+- Staggered reveal
+
+Do not invent certification dates, IDs or issuing authorities.
+
+---
+
+# 16. CONTACT SECTION
+
+Create a premium final contact experience.
+
+Headline:
+
+LET'S BUILD SOMETHING AMAZING TOGETHER.
+
+Description:
+
+"Have a project, idea or opportunity? I'd love to hear from you."
+
+Include:
+
+- Contact form
+- GitHub
+- LinkedIn
+- Email
+- Download CV
+
+Known profile links:
+
+LinkedIn:
+https://www.linkedin.com/in/md-aryan-7a551b2b0/
+
+GitHub:
+https://github.com/aryanmd-786
+
+Do not invent an email address.
+
+If the email is unavailable, use a clear placeholder in development and list it in the final setup checklist.
+
+Implement form validation.
+
+Provide appropriate success and error feedback.
+
+If there is no backend email service, provide a mailto fallback after the actual email is supplied.
+
+---
+
+# 17. MIXED CINEMATIC SECTION TRANSITIONS
+
+Every section must have a distinctive motion identity.
+
+### Hero
+
+3D metallic text reveal, orbital rings and portrait entrance.
+
+### About
+
+Floating photograph, glass framing and parallax.
+
+### Skills
+
+Floating technology elements and interactive cards.
+
+### Experience
+
+Animated timeline.
+
+### Projects
+
+Large visual reveals and perspective transitions.
+
+### Journey
+
+Cinematic education timeline.
+
+### Certifications
+
+Staggered glass-card animation.
+
+### Contact
+
+Liquid chrome waves and cinematic final transition.
+
+Use a combination of:
+
+- GSAP
+- ScrollTrigger
+- CSS 3D
+- Three.js
+- WebGL
+- Canvas
+- Framer Motion where appropriate
+
+Do not use every library for every animation.
+
+Choose the most suitable implementation.
+
+---
+
+# 18. CURSOR AND HOVER INTERACTIONS
+
+Create a premium custom cursor system for desktop.
+
+### Features
+
+- Cursor-following glow
+- Magnetic buttons
+- Text hover animation
+- Glass-card tilt
+- Animated underline
+- Interactive image lighting
+- Hover transitions
+- Pointer-responsive parallax
+
+The navigation text should have a distinctive hover effect.
+
+Buttons should respond naturally.
+
+Use native cursor behaviour on touch devices.
+
+Never interfere with text selection or keyboard navigation.
+
+---
+
+# 19. FOOTER DESIGN
+
+Create a futuristic premium footer.
+
+Include:
+
+- Liquid chrome waves
+- Cyan-violet illumination
+- Minimal floating elements
+- Social links
+- Back-to-top interaction
+- Copyright
+- Contact CTA
+
+Maintain visual consistency with the main website.
+
+---
+
+# 20. DOWNLOAD CV FUNCTIONALITY
+
+The Download CV button must be present in:
+
+- Navigation
+- Hero
+- Contact
+
+Use the actual uploaded file:
+
+`04-md-aryan-resume.pdf`
+
+Place it at:
+
+`/public/assets/md-aryan-cv.pdf`
+
+Ensure:
+
+- Working download link
+- Correct download filename
+- Correct file path
+- PDF opens correctly
+- No fake download animation
+- No broken link
+
+---
+
+# 21. TECHNICAL DEVELOPMENT STACK
+
+Build a modern and maintainable frontend project.
+
+Preferred technologies:
+
+- React
+- TypeScript
+- Vite
+- Modern CSS
+- GSAP
+- GSAP ScrollTrigger
+- Three.js or React Three Fiber
+- Lucide Icons
+
+Tailwind CSS may be used if it improves consistency.
+
+Use compatible stable dependency versions.
+
+Do not install unnecessary packages.
+
+### Suggested Folder Architecture
+
+src/
+  components/
+    Navbar/
+    Hero/
+    PhotoTransformation/
+    About/
+    Skills/
+    Experience/
+    Projects/
+    Journey/
+    Certifications/
+    Contact/
+    Footer/
+
+  animations/
+    gsap/
+    particles/
+    transitions/
+
+  assets/
+  data/
+  hooks/
+  styles/
+  utils/
+
+public/
+  assets/
+    01-hero-portrait.png
+    02-about-sunglasses.webp
+    03-journey-laptop.png
+    md-aryan-cv.pdf
+
+Separate:
+
+- Components
+- Content
+- Styling
+- Animations
+- Assets
+- Utilities
+
+Avoid placing the entire website inside one enormous component.
+
+Use reusable and maintainable components.
+
+---
+
+# 22. RESPONSIVE DESIGN
+
+The website must work on:
+
+- Large desktop
+- Laptop
+- Tablet
+- Mobile
+
+### Desktop
+
+Full cinematic 3D experience.
+
+### Tablet
+
+Reduced particle density and adapted layouts.
+
+### Mobile
+
+Optimized portrait composition, typography, navigation and lightweight animation.
+
+Do not simply shrink the desktop layout.
+
+Create genuinely responsive layouts.
+
+The Hero must not overflow horizontally.
+
+All photographs must remain visible and correctly cropped.
+
+---
+
+# 23. PERFORMANCE AND ACCESSIBILITY
+
+Performance is mandatory.
+
+Implement:
+
+- Lazy loading
+- Image optimization
+- Efficient animation loops
+- Intersection Observer
+- GPU-friendly transforms
+- Reduced particle counts on mobile
+- Lazy loading of 3D scenes
+- Proper event-listener cleanup
+- Proper Three.js resource disposal
+- Appropriate device pixel ratio
+- Reduced Motion support
+
+Respect:
+
+`prefers-reduced-motion`
+
+Use semantic HTML.
+
+Provide keyboard navigation.
+
+Maintain adequate text contrast.
+
+Avoid unnecessary layout shifts.
+
+Do not sacrifice usability for animation.
+
+---
+
+# 24. STRICT CONTENT ACCURACY
+
+Use the uploaded resume and user-confirmed information as the authoritative sources.
+
+Confirmed details:
+
+- Name: MD ARYAN
+- Professional Identity: Software Developer & AI/ML Enthusiast
+- M.Sc. Informatics: 2026 – Present
+- University: University of Delhi
+- BCA: 2023 – 2026
+- BCA College: A.N. College, Patna
+- BCA Score: 69%
+- AI Resume Builder Stack: Python, Streamlit, SQLite, ReportLab
+
+Do not invent:
+
+- Experience
+- Projects
+- Metrics
+- Client names
+- Email addresses
+- Certification IDs
+- Skill percentages
+- Educational qualifications
+- Project URLs
+
+If any information is unavailable, use a clear placeholder and list it in the final setup checklist.
+
+---
+
+# 25. DEVELOPMENT EXECUTION
+
+Build the entire website from scratch.
+
+Do not stop after the Hero section.
+
+Do not deliver only a static mockup.
+
+Do not ask the user to approve every individual section before building.
+
+Follow this implementation sequence:
+
+1. Inspect the environment.
+2. Identify uploaded assets.
+3. Create the project structure.
+4. Configure dependencies.
+5. Establish design tokens.
+6. Implement global typography.
+7. Build the navigation.
+8. Build the complete Hero.
+9. Implement the particle and smoke transformation.
+10. Build every remaining section.
+11. Implement the dynamic 3D environment.
+12. Implement all interactions.
+13. Integrate all three personal photographs.
+14. Integrate the actual resume PDF.
+15. Implement responsive layouts.
+16. Test the complete website.
+17. Fix critical errors.
+
+If working in a fresh environment, create the required files.
+
+If working in an existing environment, inspect it before changing anything.
+
+Do not overwrite unrelated files.
+
+Do not claim that an effect works unless it has actually been implemented and tested.
+
+---
+
+# 26. FINAL QUALITY ASSURANCE
+
+Before completing the project, verify:
+
+- All eight assets are identified correctly.
+- All three personal photographs are used in their assigned sections.
+- No design reference is mistaken for a personal photograph.
+- The Hero portrait is correct.
+- The PORTFOLIO text appears behind the portrait.
+- Orbital rings work.
+- Photo transformation works.
+- Reverse scrolling reconstructs the portrait.
+- Every navigation link works.
+- All sections render correctly.
+- All buttons work.
+- CV downloads correctly.
+- Contact interactions work.
+- No broken images.
+- No broken links.
+- No horizontal overflow.
+- Mobile navigation works.
+- No overlapping text.
+- No major console errors.
+- No missing dependencies.
+- Reduced-motion mode works.
+- Performance is acceptable.
+
+Test at desktop, tablet and mobile resolutions.
+
+Fix critical errors before presenting the final website.
+
+---
+
+# 27. FINAL CREATIVE DIRECTION
+
+The website must communicate:
+
+CREATIVITY.
+TECHNOLOGY.
+INTELLIGENCE.
+PRECISION.
+PROFESSIONALISM.
+
+The final experience must feel like a premium futuristic digital universe.
+
+It must have a unique identity, not resemble a generic AI-generated developer template.
+
+The actual person, their projects, education and professional skills must remain the central focus.
+
+The first impression should be visually extraordinary.
+
+The complete experience must remain readable, responsive, accessible and professional.
+
+### FINAL PROJECT TITLE
+
+MD ARYAN — PREMIUM CINEMATIC 3D DEVELOPER PORTFOLIO
+
+### FINAL INSTRUCTION
+
+Build the complete project from scratch.
+
+Use all uploaded assets according to their exact mapping.
+
+Follow the locked colour palette and visual identity.
+
+Implement all website sections and interactions.
+
+Deliver a fully functional, responsive, polished website with clean and maintainable source code.
+
+Do not stop at planning or a design preview.
+
+Implement the complete experience.

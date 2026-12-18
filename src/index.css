@@ -1,0 +1,183 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-navy: #02040A;
+    --bg-black: #05070D;
+    --bg-secondary: #080D19;
+    --glass-surface: #0B1426;
+    --electric-blue: #2776D2;
+    --neon-cyan: #56B8D9;
+    --deep-violet: #7C3AED;
+    --electric-purple: #A855F7;
+    --soft-white: #F5F7FF;
+    --secondary-text: #AAB6CC;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Space Grotesk', sans-serif;
+    background-color: #02040A;
+    color: #F5F7FF;
+  }
+
+  ::selection {
+    background: rgba(86, 184, 217, 0.35);
+    color: #ffffff;
+  }
+}
+
+/* Custom Typography Utilities */
+.font-orbitron {
+  font-family: 'Orbitron', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.font-space {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.font-sora {
+  font-family: 'Sora', sans-serif;
+}
+
+.font-mono-tech {
+  font-family: 'IBM Plex Mono', monospace;
+}
+
+/* Metallic Chrome 3D Typography */
+.chrome-title-3d {
+  background: linear-gradient(180deg, #FFFFFF 0%, #CCD9F5 35%, #56B8D9 65%, #1D4ED8 85%, #0B1938 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 8px rgba(86, 184, 217, 0.4)) drop-shadow(0 15px 35px rgba(124, 58, 237, 0.3));
+}
+
+.chrome-metallic-text {
+  background: linear-gradient(135deg, #FFFFFF 0%, #D8E6FC 40%, #76A9FA 70%, #9061F9 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.cyan-violet-gradient {
+  background: linear-gradient(135deg, #56B8D9 0%, #2776D2 45%, #A855F7 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Liquid Glass Cards & Panels */
+.liquid-glass-card {
+  background: linear-gradient(135deg, rgba(11, 20, 38, 0.75) 0%, rgba(8, 13, 25, 0.65) 100%);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(86, 184, 217, 0.22);
+  box-shadow: 0 8px 32px 0 rgba(2, 4, 10, 0.6),
+              inset 0 1px 1px 0 rgba(255, 255, 255, 0.15),
+              inset 0 -1px 1px 0 rgba(124, 58, 237, 0.2);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.liquid-glass-card:hover {
+  border-color: rgba(86, 184, 217, 0.5);
+  box-shadow: 0 16px 40px -8px rgba(39, 118, 210, 0.35),
+              inset 0 1px 2px 0 rgba(255, 255, 255, 0.3),
+              inset 0 -1px 2px 0 rgba(168, 85, 247, 0.3);
+}
+
+/* Ultra Glass Pill / Badge */
+.liquid-glass-pill {
+  background: linear-gradient(135deg, rgba(15, 25, 48, 0.8) 0%, rgba(10, 18, 34, 0.7) 100%);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(86, 184, 217, 0.3);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4), inset 0 1px 1px rgba(255, 255, 255, 0.2);
+}
+
+/* Liquid Glass Buttons */
+.liquid-glass-btn-primary {
+  background: linear-gradient(135deg, #56B8D9 0%, #2776D2 60%, #7C3AED 100%);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #FFFFFF;
+  box-shadow: 0 0 25px rgba(86, 184, 217, 0.4), inset 0 1px 2px rgba(255, 255, 255, 0.4);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.liquid-glass-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 35px rgba(86, 184, 217, 0.7), 0 8px 24px rgba(124, 58, 237, 0.4), inset 0 1px 3px rgba(255, 255, 255, 0.6);
+}
+
+.liquid-glass-btn-secondary {
+  background: rgba(11, 20, 38, 0.7);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(86, 184, 217, 0.35);
+  color: #F5F7FF;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3), inset 0 1px 1px rgba(255, 255, 255, 0.15);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.liquid-glass-btn-secondary:hover {
+  transform: translateY(-2px);
+  border-color: rgba(168, 85, 247, 0.6);
+  background: rgba(15, 27, 52, 0.85);
+  box-shadow: 0 0 20px rgba(124, 58, 237, 0.35), inset 0 1px 2px rgba(255, 255, 255, 0.3);
+}
+
+/* Futuristic Grid Lines */
+.tech-grid-bg {
+  background-image: 
+    linear-gradient(to right, rgba(39, 118, 210, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(39, 118, 210, 0.07) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Scanline Overlay */
+.scanline-overlay {
+  background: linear-gradient(
+    to bottom,
+    rgba(255,255,255,0),
+    rgba(255,255,255,0) 50%,
+    rgba(86, 184, 217, 0.02) 50%,
+    rgba(86, 184, 217, 0.02)
+  );
+  background-size: 100% 4px;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #02040A;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #2776D2, #7C3AED);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #56B8D9, #A855F7);
+}
+
+/* Custom Cursor styling */
+.custom-cursor-glow {
+  pointer-events: none;
+  position: fixed;
+  width: 450px;
+  height: 450px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(86, 184, 217, 0.12) 0%, rgba(124, 58, 237, 0.06) 40%, transparent 70%);
+  transform: translate(-50%, -50%);
+  z-index: 9999;
+  transition: width 0.3s ease, height 0.3s ease, background 0.3s ease;
+}
+
+.custom-cursor-dot {
+  pointer-events: none;
+  position: fixed;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #56B8D9;
+  box-shadow: 0 0 12px #56B8D9, 0 0 24px #7C3AED;
+  transform: translate(-50%, -50%);
+  z-index: 10000;
+  transition: transform 0.1s ease-out;
+}
